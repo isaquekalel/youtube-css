@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    scrollbar-width: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    background-color: #F9F9F9;
+    height: 60px;
+}
+
+body {
+    background-color: #e9e7e7;
+}
+
+.menu1 {
+    display: flex;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 7%;
+}
+
+.pesquisa img {
+    width: 23px;
+    height: 23px;
+    margin: 5px;
+}
+
+.pesquisa {
+    display: flex;
+    justify-content: center;
+    border: 1px black solid;
+    flex: 1;
+    max-width: 400px;
+}
+
+.search {
+    flex: 1;
+    padding: 8px;
+    outline: none;
+    border: none;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 0px 20px;
+}
+
+nav img {
+    cursor: pointer;
+}
+
+.video,
+.videos-laterais {
+    padding: 10px;
+}
+
+.video h1 {
+    padding: 10px 0px;
+    height: 0px;
+}
+
+.video img {
+    width: 800px;
+    border-radius: 10px;
+}
+
+.menuvideo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    max-width: 800px;
+    margin: 10px 0px;
+}
+
+.menuvideo img {
+    cursor: pointer;
+}
+
+.canal div {
+    padding: 5px 0px;
+}
+
+.canal {
+    display: flex;
+}
+
+.canal img {
+    margin: 0 10px;
+    width: 42px;
+    height: 42px;
+}
+
+.canal h1,
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.canal p {
+    padding: 0;
+}
+
+.menues {
+    margin-top: 5px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.inscrever {
+    border: none;
+    color: white;
+    background-color: rgb(221, 2, 2);
+    border-radius: 2px;
+    width: 120px;
+    height: 33px;
+    margin: 0 15px;
+    font-size: 12px;
+}
+
+.inscrever:hover {
+    cursor: pointer;
+    background-color: rgb(208, 1, 1);
+}
+
+.like {
+    display: flex;
+}
+
+.like img {
+    width: 24px;
+    height: 24px;
+    margin: 0px 10px;
+}
+
+.deslike {
+    display: flex;
+}
+
+.deslike img {
+    width: 24px;
+    height: 24px;
+    margin: 0px 10px;
+}
+
+.compartilhar {
+    display: flex;
+}
+
+.compartilhar img {
+    width: 24px;
+    height: 24px;
+    margin: 0px 10px;
+}
+
+.dowload {
+    display: flex;
+}
+
+.dowload img {
+    width: 24px;
+    height: 24px;
+    margin: 0px 10px;
+}
+
+.visu, .descri {
+   padding: 0 10px;
+}
+
+.visu {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.descri {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    max-width: 450px;
+    font-weight: 100;
+}
+
+.videos-laterais {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 15px;
+}
+
+.cada-video {
+    display: flex;
+}
+
+.cada-video img {
+    height: 90px;
+    border-radius: 5px;
+}
+
+.cada-video:hover {
+    cursor: pointer;
+    background-color: #0a0a0a0a;
+
+}
+
+main {
+    padding: 20px 3%;
+    align-items: flex-start;
+    display: flex;
+    gap: 24px;
+}
+
+.conteudo {
+    flex: 3;
+    max-width: 800px;
+}
+
+.video {
+    font-size: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.cada-video h1,
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: start;
+    padding: 0px 10px 10px;
+    flex-wrap: wrap;
+}
+
+
+.titu h1 {
+    font-size: 12px;
+}
